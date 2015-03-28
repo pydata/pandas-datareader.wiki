@@ -3,7 +3,6 @@
 to a new milestone.
 - Make sure the builds are green across all platforms we monitor: linux, windows, 
 sparc (debian), and freebsd. 
-- Do a vbench comparison against previous releases to catch perf regressions.
 - Review Experimental features from previous releases and see what's
 ready to mark as stable. Update docstring/docs as necessary and document in
 release notes. Make sure Experimental features are documented as such 
@@ -17,7 +16,7 @@ run a spellcheck.
 cython is not required for installation from tarball/pypi (now also part of travis scripts, but check).
 - Open a pre-release issue and mention related parties. Send a headsup to pandas-dev.
   This should be at least a few days to a week before the release.
-
+- Add the rc-release to pandas-datareader's .travis.yml
 ### Updating pandas-website
 - clone the repo: ``https://github.com/pydata/pandas-website.git``
 - update the ``.rst`` files and ``_themes/pydata/layout.html`` when adding a new version
@@ -59,9 +58,9 @@ cython is not required for installation from tarball/pypi (now also part of trav
 setup up a new empty ``doc/v0.16.1.txt`` for the next expected version. and make a new
 commit to start the new cycle.
 - Double check everything. Once you push the commit there's no changing history.
-- Push the commits ``git push https://github.com/pydata/pandas.git master``
-- Push the tag! ``git push --tags https://github.com/pydata/pandas.git master``. 
-- This will cause a new release on [github](https://github.com/pydata/pandas/releases), which will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels. Edit the release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
+- Push the commits ``git push https://github.com/pydata/pandas-datareader.git master``
+- Push the tag! ``git push --tags https://github.com/pydata/pandas-datareader.git master``. 
+- This will cause a new release on [github](https://github.com/pydata-datareader/pandas/releases), which will cause folks (grokhle) to create the windows binaries and (matthew brett) to generate mac wheels. [NTD: Do we need this for data-reader?] Edit the release to have the ANN message, then publish it. You may have to re-edit to have the correct doc pointers (to release docs)
 - Windows Builds
   - Built automatically when the release is published (takes a couple of hours)
   - Download from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pandas)
