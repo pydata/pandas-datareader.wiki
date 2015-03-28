@@ -17,6 +17,7 @@ cython is not required for installation from tarball/pypi (now also part of trav
 - Open a pre-release issue and mention related parties. Send a headsup to pandas-dev.
   This should be at least a few days to a week before the release.
 - Add the rc-release to pandas-datareader's .travis.yml
+
 ### Updating pandas-website
 - clone the repo: ``https://github.com/pydata/pandas-website.git``
 - update the ``.rst`` files and ``_themes/pydata/layout.html`` when adding a new version
