@@ -1,5 +1,5 @@
 ## External Links
-* [Pandas Website] (pandas.pydata.org)
+* [Pandas Website] (http://pandas.pydata.org)
 * [Current Docs] (https://pandas-datareader.readthedocs.org/en/latest/index.html)
 
 ## For maintainers
