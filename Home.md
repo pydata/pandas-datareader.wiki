@@ -1,2 +1,2 @@
 # For maintainers
-* Release Checklist
+* [Release Checklist] (https://github.com/pydata/pandas-datareader/wiki/Release-Checklist)
